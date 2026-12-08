@@ -1,0 +1,200 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    font-size: 14px;
+    text-align: center;
+}
+
+header {
+    background-color: #0750ad;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0 0 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 12px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 1px solid #aaa;
+}
+
+h2 {
+    font-size: 20px;
+    margin: 0 0 20px;
+}
+
+/* Profile */
+.profile {
+    width: 250px;
+    height: 250px;
+    max-width: 85%;
+    border-radius: 50%;
+    background-color: #c7ddfa;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile svg {
+    width: 100%;
+    height: 100%;
+}
+
+#about p {
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+/* Skills table */
+table {
+    width: 60%;
+    max-width: 500px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #0750ad;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #0750ad;
+    padding: 9px;
+    font-size: 12px;
+}
+
+/* Projects */
+.project {
+    background-color: white;
+    width: 55%;
+    max-width: 450px;
+    margin: 10px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px #ddd;
+}
+
+.project h3 {
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+.project p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Contact form */
+form {
+    width: 60%;
+    max-width: 500px;
+    margin: auto;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 35% 65%;
+    border: 1px solid #0750ad;
+    background-color: white;
+}
+
+.form-row label {
+    padding: 10px;
+    border-right: 1px solid #0750ad;
+    font-size: 12px;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 95%;
+    margin: 5px;
+    padding: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.form-row textarea {
+    resize: vertical;
+    min-height: 45px;
+}
+
+button {
+    background-color: #0750ad;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #003b85;
+}
+
+.send-button {
+    width: 35%;
+    margin: 8px auto 0;
+    display: block;
+}
+
+/* Back to top */
+.back-top {
+    display: block;
+    width: fit-content;
+    margin: 15px 0 0 auto;
+    text-decoration: none;
+    background-color: #0750ad;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.back-top:hover {
+    background-color: #003b85;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    table, form, .project {
+        width: 95%;
+    }
+
+    .profile {
+        width: 210px;
+        height: 210px;
+    }
+
+    nav a {
+        margin: 0 5px;
+    }
+
+    .form-row {
+        grid-template-columns: 30% 70%;
+    }
+}
